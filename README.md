@@ -44,5 +44,4 @@ Use sample or fake resumes only. Do not upload real personal data.
 - Add LLM-based summaries of each candidate
 - Improve skill extraction with NER
 
-## Author
-[Your Name] - [LinkedIn / email]
+
